@@ -1,0 +1,33 @@
+{
+  "name": "sp-number-kit",
+  "version": "1.0.0",
+  "description": "A small collection of handy number utility functions - even/odd, prime, factorial, gcd, lcm, clamp, average, and more.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sanpra-tech/sp-number-kit.git"
+  },
+  "homepage": "https://github.com/sanpra-tech/sp-number-kit#readme",
+  "bugs": {
+    "url": "https://github.com/sanpra-tech/sp-number-kit/issues"
+  },
+  "keywords": [
+    "number",
+    "utils",
+    "utility",
+    "math",
+    "prime",
+    "factorial",
+    "gcd",
+    "lcm",
+    "clamp"
+  ],
+  "author": "Sandeep",
+  "license": "MIT",
+  "files": [
+    "index.js"
+  ]
+}
