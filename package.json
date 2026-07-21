@@ -1,6 +1,6 @@
 {
   "name": "sp-number-kit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A small collection of handy number utility functions - even/odd, prime, factorial, gcd, lcm, clamp, average, and more.",
   "main": "index.js",
   "scripts": {
